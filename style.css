@@ -1,0 +1,91 @@
+body {
+    text-align:center;
+    font-family: happy monkey, cursive;
+    background: linear-gradient(#a2d2ff,pink);
+    color: #ffffff;
+    text-shadow: 0px 0px 1px #000000;
+}
+
+
+.nick-image {
+    width:150px;
+    border-radius: 50%;
+    border:7px solid #EFB0C9;
+}
+
+#b-age {
+    background: #EFB0C9;
+    border-radius: 4px;
+    padding: 5px 10px;
+    margin: 15px 0 10px 0;
+    font-size: 25px;
+}
+
+#b-date {
+    background: #EFB0C9;
+    border-radius: 4px;
+    padding: 5px 10px;
+    margin:0;
+    font-size: 15px;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.gift-img {
+    margin:0 auto;
+    background-image: url("https://i.etsystatic.com/10158652/r/il/e9267d/1320400492/il_570xN.1320400492_d0mh.jpg");
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position: center;
+    border: 6px solid red;
+    border-radius: 10px;
+    height: 600px;
+    width: 800px
+    }
+
+#gift-title {
+    margin-bottom:10px
+}
+
+#gift-head {
+    margin-top: 0px
+}
+
+#gift-img-happy:hover {
+    background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYTBpZ3hhejh5eGcwZjd5MmxpdXVlZTIxbWJ0ODJ3eTQxdWgyY21xdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hZj44bR9FVI3K/giphy.gif")
+}
+
+
+
+#gift-img-hot:hover {
+    background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExODRpZmkxZWltanV0NTFmbzRnbmp2NHN0bWh6cnJmaWx1d2ozMXhwcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l0EoBCmxtSZhJQvxS/giphy.gif")
+}
+
+#gift-img-genius:hover {
+   background-image:url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExejV1czh3MHllNnl3dG0xa3M3eHFjZXE1a3ZsZ2liZjg1NnF2cGRtdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5FoxedYWNVmO4/giphy.gif")
+}
+
+#gift-img-badass:hover {
+  background-image:url("https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExb3Z3Z2kwamE5ZG85YnJ4NWh1Zmx5bzFzOWh0MWxxaW1nMmx0cm1oYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QAsBwSjx9zVKoGp9nr/giphy.gif")
+}
+
+#gift-img-cheers{
+    height:300px
+}
+
+#gift-img-cheers:hover {
+    background-image: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExN294MWtocHg4bHIwMXBpa2lsazB0a3FobWNrZmIwdmdub3Vvdm4xNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/BPJmthQ3YRwD6QqcVD/giphy.gif")
+}
+
+#final{
+    font-style:italic;
+    margin:30px;
+    width:400px;
+    margin-left:auto;
+    margin-right:auto
+}
